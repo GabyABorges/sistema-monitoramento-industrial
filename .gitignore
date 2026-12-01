@@ -1,0 +1,20 @@
+# Segredos e configuracoes locais
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+local_secrets.sql
+roles_globais*.sql
+
+# Arquivos temporarios e ambientes
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# Dumps temporarios gerados pelo script PowerShell
+sql/backup/

@@ -1,0 +1,10 @@
+# Execute no Git Bash ou terminal, dentro desta pasta, depois de criar um repositorio vazio no GitHub.
+# Substitua a URL pelo endereco HTTPS do SEU repositorio.
+
+git init
+git add .
+git status
+git commit -m "Adiciona projeto final de banco de dados"
+git branch -M main
+git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git push -u origin main
